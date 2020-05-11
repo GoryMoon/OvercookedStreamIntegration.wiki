@@ -23,7 +23,7 @@ Randomly moves the player (the defaults are pretty good)
 `van*` is the van you move between the maps
 ```json
 {
-	"type": "switch_items",
+	"type": "move",
 	"playerMin": 0.0,
 	"playerMax": 1.5,
 	"vanMin": 1.5,
