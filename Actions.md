@@ -5,7 +5,7 @@ The options for the actions and the defaults can be found below
 Drops the item the players are holding on the spot
 ```json
 {
-    "type": "drop_item"
+	"type": "drop_item"
 }
 ```
 
@@ -13,7 +13,7 @@ Drops the item the players are holding on the spot
 Throws the item the players are holding forwards of the player direction
 ```json
 {
-    "type": "throw_item"
+	"type": "throw_item"
 }
 ```
 
@@ -23,11 +23,11 @@ Randomly moves the player (the defaults are pretty good)
 `van*` is the van you move between the maps
 ```json
 {
-    "type": "switch_items",
-    "playerMin": 0.0,
-    "playerMax": 1.5,
-    "vanMin": 1.5,
-    "vanMin": 3
+	"type": "switch_items",
+	"playerMin": 0.0,
+	"playerMax": 1.5,
+	"vanMin": 1.5,
+	"vanMin": 3
 }
 ```
 
@@ -35,7 +35,7 @@ Randomly moves the player (the defaults are pretty good)
 Switches the location of the players
 ```json
 {
-    "type": "switch_location"
+	"type": "switch_location"
 }
 ```
 
@@ -43,6 +43,6 @@ Switches the location of the players
 Switches the items the players are holding
 ```json
 {
-    "type": "switch_items"
+	"type": "switch_items"
 }
 ```
