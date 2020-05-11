@@ -27,7 +27,7 @@ Randomly moves the player (the defaults are pretty good)
 	"playerMin": 0.0,
 	"playerMax": 1.5,
 	"vanMin": 1.5,
-	"vanMin": 3
+	"vanMax": 3
 }
 ```
 
